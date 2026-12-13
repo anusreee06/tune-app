@@ -38,7 +38,7 @@ Use code with caution.
 1. Clone the Repository
 
 bash
-git clone https://github.com/YOUR-USERNAME/tune-app.git
+git clone https://github.com/anusreee06/tune-app.git
 cd tune-app
 Use code with caution.
 
@@ -52,10 +52,7 @@ Use code with caution.
 
 Create a .env file in the root directory of the project and add your API keys:
 env
-EXPO_PUBLIC_GEMINI_API_KEY=your_gemini_api_key_here
-EXPO_PUBLIC_FIREBASE_API_KEY=your_firebase_api_key_here
-Use code with caution.
-(Note: .env is excluded via .gitignore to keep API keys secure.)
+
 
 4. Start the Development Server
 
